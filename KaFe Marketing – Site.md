@@ -6,7 +6,7 @@ Vamos conversar
 
 # Criatividade para dar forma à sua marca e intenção à sua comunicação.
 
-No KaFe, conectamos design, estratégia e conteúdo para ajudar marcas a expressarem sua essência e se aproximarem do público. Da criação da identidade visual à comunicação nas redes sociais, cada projeto começa com escuta e ganha forma com propósito.
+Na KaFe, conectamos design, estratégia e conteúdo para ajudar marcas a expressarem sua essência e se aproximarem do público. Da criação da identidade visual à comunicação nas redes sociais, cada projeto começa com escuta e ganha forma com propósito.
 
 [Conheça meus serviços](#servicos)[Explore os projetos](#projetos)
 
@@ -26,7 +26,7 @@ Serviço
 
 ## Identidade Visual
 
-A partir de R$ 1.500,00 por projeto
+A partir de R$ 850,00 por projeto
 
 Para traduzir a essência da marca em uma identidade visual consistente e reconhecível.
 
